@@ -301,7 +301,7 @@ def wrap(text, limit):
 
 def card(p, theme, stars):
     t = THEMES[theme]
-    cw, ch = 470, 190
+    cw, ch = 470, 210
     b = [
         f'<rect x="4" y="4" width="{cw - 8}" height="{ch - 8}" fill="{t["card_bg"]}"/>',
         # pixel border: straight edges with notched corners
@@ -314,18 +314,18 @@ def card(p, theme, stars):
     tw = text_width(tag, 2) + 16
     b.append(f'<rect x="{cw - 26 - tw}" y="28" width="{tw}" height="24" fill="{p["color"]}"/>')
     b.append(pixel_text(tag, cw - 26 - tw + 8, 33, 2, "#ffffff"))
-    for i, line in enumerate(wrap(p["desc"], 54)[:3]):
-        b.append(f'<text x="26" y="{86 + i * 22}" font-family="{SANS}" font-size="15" '
+    for i, line in enumerate(wrap(p["desc"], 44)[:3]):
+        b.append(f'<text x="26" y="{90 + i * 25}" font-family="{SANS}" font-size="18" '
                  f'fill="{t["card_text"]}" shape-rendering="auto">{line}</text>')
     fy = ch - 26
     b.append(f'<rect x="26" y="{fy - 10}" width="10" height="10" fill="{LANG_COLORS.get(p["lang"], t["muted"])}"/>')
-    b.append(f'<text x="44" y="{fy}" font-family="{SANS}" font-size="13" fill="{t["muted"]}" '
+    b.append(f'<text x="44" y="{fy}" font-family="{SANS}" font-size="15" fill="{t["muted"]}" '
              f'shape-rendering="auto">{p["lang"]}</text>')
     right = p.get("site", "")
-    if p.get("repo"):
-        n = stars.get(p["repo"], 0)
+    n = stars.get(p.get("repo", ""), 0)
+    if n >= 3:  # a zero next to a fresh repo reads worse than no count
         right = f"★ {n}" + (f"  ·  {right}" if right else "")
-    b.append(f'<text x="{cw - 26}" y="{fy}" text-anchor="end" font-family="{SANS}" font-size="13" '
+    b.append(f'<text x="{cw - 26}" y="{fy}" text-anchor="end" font-family="{SANS}" font-size="15" '
              f'fill="{t["muted"]}" shape-rendering="auto">{right}</text>')
     return svg(cw, ch, "".join(b), p["title"].title())
 
@@ -333,20 +333,16 @@ def card(p, theme, stars):
 PROJECTS = [
     dict(slug="svg-logo-generator", title="SVG LOGO GENERATOR", tag="LIVE", color="#7c5cff",
          repo="svg-logo-generator", site="svglogogenerator.com", lang="TypeScript",
-         desc="Describe your company, get an AI logo, download it as a clean, editable SVG. "
-              "Also image to SVG, icons, favicons, patterns and QR codes."),
+         desc="Describe your company, get an AI logo, and download it as a clean, editable SVG."),
     dict(slug="okom", title="OKOM", tag="BETA", color="#ff5c8a",
          repo="okom-ai", site="okom.ai", lang="Python",
-         desc="Cold outreach run by agents. Describe a campaign in plain words and an agent "
-              "builds it as an editable flowchart, then a worker runs it."),
+         desc="Cold outreach run by agents. Describe a campaign and an agent builds it as a flowchart you can edit."),
     dict(slug="reel-transcriber", title="REEL TRANSCRIBER", tag="OSS", color="#22b573",
          repo="instagram-reel-transcriber", lang="Python",
-         desc="Self-hosted Instagram Reel transcriber. Downloads Reels, transcribes them "
-              "locally with Whisper, shows likes and comments alongside."),
+         desc="Download Instagram Reels and transcribe them on your own machine with Whisper."),
     dict(slug="ai-news-daily", title="AI NEWS DAILY", tag="DAILY", color="#ff9f1c",
          repo="Horizon", site="live digest", lang="Python",
-         desc="About a hundred AI sources read, scored and filtered every morning, "
-              "then published as one short digest. Runs on GitHub Actions."),
+         desc="My daily AI digest: 100 sources scored and filtered each morning. Built on Thysrael's Horizon."),
 ]
 
 # ------------------------------------------------------------------ inventory
