@@ -43,7 +43,7 @@ def font_face(family, file, text, weight="400"):
     opts = subset.Options()
     opts.flavor = "woff2"
     opts.layout_features = ["kern", "liga"]
-    font = TTFont(FONTS / file)
+    font = TTFont(FONTS / file, recalcTimestamp=False)  # keep output identical run to run
     sub = subset.Subsetter(opts)
     sub.populate(text=text + " ")
     sub.subset(font)
