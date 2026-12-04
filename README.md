@@ -42,7 +42,7 @@ I build AI systems that companies own, teach teams how to use AI, and make short
   <a href="https://github.com/aashishpahwa/svg-logo-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-svg-logo-generator-dark.svg"><img src="assets/card-svg-logo-generator-light.svg" width="49%" alt="SVG Logo Generator"></picture></a>
   <a href="https://github.com/aashishpahwa/okom-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-okom-dark.svg"><img src="assets/card-okom-light.svg" width="49%" alt="Okom"></picture></a>
   <a href="https://github.com/aashishpahwa/instagram-reel-transcriber"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-reel-transcriber-dark.svg"><img src="assets/card-reel-transcriber-light.svg" width="49%" alt="Reel Transcriber"></picture></a>
-  <a href="https://github.com/aashishpahwa/Horizon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-news-daily-dark.svg"><img src="assets/card-ai-news-daily-light.svg" width="49%" alt="AI News Daily"></picture></a>
+  <a href="https://github.com/aashishpahwa/ideation-box"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ideation-box-dark.svg"><img src="assets/card-ideation-box-light.svg" width="49%" alt="Ideation Box"></picture></a>
 </p>
 
 <picture>

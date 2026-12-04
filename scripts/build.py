@@ -143,9 +143,9 @@ PROJECTS = [
     dict(slug="reel-transcriber", title="Reel Transcriber", tag="Open source",
          repo="instagram-reel-transcriber", lang="Python",
          desc="Download Instagram Reels and transcribe them on your own machine with Whisper."),
-    dict(slug="ai-news-daily", title="AI News Daily", tag="Daily",
-         repo="Horizon", site="live digest", lang="Python",
-         desc="My daily AI digest: 100 sources scored and filtered each morning. Built on Thysrael's Horizon."),
+    dict(slug="ideation-box", title="Ideation Box", tag="Open source",
+         repo="ideation-box", lang="JavaScript",
+         desc="Drop a Reel or TikTok link on a whiteboard and get its frames, transcript and pacing. Runs on your PC."),
 ]
 
 # ------------------------------------------------------------------ toolkit chips
