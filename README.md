@@ -26,12 +26,10 @@ I build AI systems that companies own, teach teams how to use AI, and make short
   <img src="assets/title-run-light.svg" width="100%" alt="What I run">
 </picture>
 
-| | |
-|---|---|
-| **[Koso.ai](https://koso.ai)** | A custom AI development agency. We build AI agents, workflows and internal AI systems that the client owns, and train their teams to use them. |
-| **[Feedough](https://feedough.com)** | A free resource for entrepreneurs, with startup guides and 200+ free AI tools, including the AI Prompt Generator. |
-| **[@okaashish](https://www.instagram.com/okaashish/)** | Short videos on AI tools, plus [step-by-step guides](https://aashishpahwa.com/bio) for every post. |
-| **[Pahwa Town](https://aashishpahwa.com)** | My portfolio, built as a pixel town you can walk through, with a *Talk to Aashish* AI chat. The header above is filmed from it. |
+- **[Koso.ai](https://koso.ai)**: a custom AI development agency. We build AI agents, workflows and internal AI systems that the client owns, and train their teams to use them.
+- **[Feedough](https://feedough.com)**: a free resource for entrepreneurs, with startup guides and 200+ free AI tools, including the AI Prompt Generator.
+- **[@okaashish](https://www.instagram.com/okaashish/)**: short videos on AI tools, plus [step-by-step guides](https://aashishpahwa.com/bio) for every post.
+- **[Pahwa Town](https://aashishpahwa.com)**: my portfolio, built as a pixel town you can walk through, with a *Talk to Aashish* AI chat. The header above is filmed from it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/title-shipped-dark.svg">
